@@ -1,7 +1,7 @@
 ==How to access the textbook for SYS-140-51==
 
 1. Follow the below link:
-* [[Learning O'Reilly|https://cobalt.champlain.edu/login?url=https://learning.oreilly.com/library/view/-/9780134393193/?ar&orpq&email=%5Eu]]
+* <u>[[Learning O'Reilly|https://cobalt.champlain.edu/login?url=https://learning.oreilly.com/library/view/-/9780134393193/?ar&orpq&email=%5Eu]]</u>
 
 2. If you are already signed in to the website, then press the <b>"Continue"</b> button below the image of the book's cover. You should now have access to the textbook.
 
