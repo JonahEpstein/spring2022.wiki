@@ -4,9 +4,7 @@
 * [[Learning O'Reilly|https://cobalt.champlain.edu/login?url=https://learning.oreilly.com/library/view/-/9780134393193/?ar&orpq&email=%5Eu]]
 
 2. If you are already signed in to the website, then press the <b>"Continue"</b> button below the image of the book's cover. You should now have access to the textbook.
-<br/>
-
-3. If you are <i>not</i> already signed in to the website, you will be prompted to enter your Champlain user and password.
+<br/> <br/>3. If you are <i>not</i> already signed in to the website, you will be prompted to enter your Champlain user and password.
 
 4. If you see the pop-up titled <b>"Welcome to the O'Reilly Learning Platform"</b>, just press the "got it" button.
 
