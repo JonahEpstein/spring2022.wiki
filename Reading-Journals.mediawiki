@@ -1,0 +1,35 @@
+=Number Systems=
+
+==Positional Number Systems==
+
+A positional number system works by having a small set of distinct numerals, with each numeral able to represent different quantities based on position. The number on unique numerals in the system (including zero) is called the <b>"base"</b> or <b>"radix"</b>.
+
+==Different Number Systems==
+
+<b>"Decimal"</b> is the name for the number system with a bace of 10 (i.e. it uses the digits 0, 1, 2, 3, 4, 5, 6, 7, 8, 9). Each position multiplies the digit by a power of 10. For example, in decimal: 
+
+721 = (7 * 10^2) + (2 * 10^1) + (1 + 10^0)
+
+<b>"Binary"</b> is the number system with only 2 numerals, 0 and 1. As an example:
+
+11001 = (1 * 2^4) + (1 * 2^3) + (0 * 2^2) + (0 * 2^1) + (1 * 2^0) = 25 in decimal.
+
+<b>"Hexedecimal"</b> is the system that uses 16 numerals. the letters A through F are used to represent the numerals after 9. For example:
+
+1B = (1 * 16^1) + (11 * 16^0) = 27 in decimal.
+
+==Computers==
+
+===Systems Used===
+
+Computers ultimately function through binary, but many times binary will be converted into Hexedecimal for ease of use. Each digit in hexadecimal can be assigned a string of 4 digits in binary, making conversion between the two easy. Programming languages such as Java and C denote a hexadecimal number by having "0x" be placed before the number.
+
+===Words===
+
+A <b>"word"<\b> is the number of binary digits that a computer can process in one instant. This will either be 32 or 64. The first digit of a word unit is labeled the <b>"most significant bit"</b>, with the last labeled the <b>"least significant bit"</b>.
+
+In order to extend the length of a binary number, zeros can be added to the beginning to the front of the number.
+
+===Signing and Two's Compliment===
+
+Signing is used to distinguish positive and negative numbers in binary. By making the most significant bit of a word with either 0 (for positive) or 1 (for negative), they can be signed as positive or negative. (???)
