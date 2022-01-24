@@ -1,2 +1,10 @@
 ==Remote Access==
 
+<b>Description:</b> Used viewportal to access a separate computer from my desktop. I first used a virtual machine to ping my assigned computer. I then used to IP obtained from the ping to access the actual computer.
+
+<b>Commands to remember:</b> 
+* "ping skiff100-[x].cyber.local", where x is the number of the skiff computer. The command lets me ping the skiff lab computers.
+* Remote Desktop Connection – application to access skiff computer.
+
+Problems: Clicking "Remote student vdi" gave me a blank gray screen. Simply refreshing the page solved the problem.
+
