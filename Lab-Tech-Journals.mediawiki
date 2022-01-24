@@ -6,5 +6,5 @@
 * "ping skiff100-[x].cyber.local", where x is the number of the skiff computer. The command lets me ping the skiff lab computers.
 * Remote Desktop Connection – application to access skiff computer.
 
-Problems: Clicking "Remote student vdi" gave me a blank gray screen. Simply refreshing the page solved the problem.
+<b>Problems:</b> Clicking "Remote student vdi" gave me a blank gray screen. Simply refreshing the page solved the problem.
 
