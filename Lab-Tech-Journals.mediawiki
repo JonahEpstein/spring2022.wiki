@@ -16,3 +16,5 @@
 <b>Commands to remember:</b> 
 * When opening the virtual machine, the file for it is in Local Disk (C:)
 
+<b>Definitions:</b>
+* Virtual Machine: Emulation of a computer system within another computer.
