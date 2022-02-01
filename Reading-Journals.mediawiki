@@ -33,3 +33,5 @@ In order to extend the length of a binary number, zeros can be added to the begi
 ===Signing and Two's Compliment===
 
 Signing is used to distinguish positive and negative numbers in binary. By making the most significant bit of a word with either 0 (for positive) or 1 (for negative), they can be signed as positive or negative. (???)
+
+=Processors=
