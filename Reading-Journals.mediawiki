@@ -42,7 +42,11 @@ The central processing unit, aka the CPU or processor, is the section of a compu
 
 ==Basics==
 
-The speed of a CPU is measured in units of hertz, with one hertz equaling 1 cycle per second. Modern CPUs usually have speeds in the range of 5 gigahertz. Register size refers to the total number of bits that a CPU can process in one cycle Modern CPU's usually have register sizes of 64 or 128 bits.
+The speed of a CPU is measured in units of hertz, with one hertz equaling 1 cycle per second. Modern CPUs usually have speeds in the range of 5 gigahertz. 
+
+==Registers==
+
+The register is a component of the CPU that temporarily store data & operations. The register size is the total number of bits that a CPU can process in one cycle. Modern CPU's usually have register sizes of 64 or 128 bits.
 
 ===Buses===
 
@@ -54,3 +58,8 @@ Pipelines are separate buses within the processor that allow for multiple tasks 
 
 The arithmetic logic unit, or ALU, is the part of the CPU that performs calculations.
 
+==Memory==
+
+There are 3 places where data for the CPU is stored: cache memory, motherboard RAM, & the hard drive. Cache memory is fastest for the CPU to access, followed by the motherboard, then the hard drive.
+
+==Clocking==
