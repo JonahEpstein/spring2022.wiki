@@ -4,7 +4,15 @@
 
 <b>Commands to remember:</b> 
 * "ping skiff100-[x].cyber.local", where x is the number of the skiff computer. The command lets me ping the skiff lab computers.
-* Remote Desktop Connection – application to access skiff computer.
+* Remote Desktop Connection – application to access skiff computer. Make sure to click "Show options"
+* Username is "cyber\jonah.epstein", computer is 192.168.1.103
 
 <b>Problems:</b> Clicking "Remote student vdi" gave me a blank gray screen. Simply refreshing the page solved the problem.
+
+==Virtual Machine==
+
+<b>Description:</b> Opened a virtual machine from the desktop of one of the Skiff computers (which was accessed remotely). The virtual machine was launched using the application VMware Workstation. 
+
+<b>Commands to remember:</b> 
+* When opening the virtual machine, the file for it is in Local Disk (C:)
 
