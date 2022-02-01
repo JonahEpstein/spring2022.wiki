@@ -73,3 +73,7 @@ A graphics processing unit, or GPU, is a type of processor that are used to proc
 ==Processor Cooling==
 
 It's important to keep a computer's CPU from overheating. There are many methods for keeping a CPU cool, including fans, heat sinks, thermal paste, thermal pads, liquid cooling, heat pipes, or even slowing the processor.
+
+==Chipset==
+
+The chipset is a set of computer chips on the motherboard that work directly in tandem with the CPU. These chips dictate things such as CPU memory & capacity.
