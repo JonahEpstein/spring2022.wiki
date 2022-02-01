@@ -42,7 +42,7 @@ The central processing unit, aka the CPU or processor, is the section of a compu
 
 ==Basics==
 
-The speed of a CPU is measured in units of hertz, with one hertz equaling 1 cycle per second. Modern CPUs usually have speeds in the range of 5 gigahertz. 
+The speed of a processor is measured in units of hertz, with one hertz equaling 1 cycle per second. Modern processors usually have speeds in the range of 5 gigahertz. 
 
 ==Registers==
 
