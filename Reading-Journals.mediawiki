@@ -46,4 +46,4 @@ The speed of a CPU is measured in units of hertz, with one hertz equaling 1 cycl
 
 ===Buses===
 
-Binary code is passed to different computer components electrically via sets of lines called buses. The buses inside the CPU are called the internal data bus, and the rest are external. The number of lines in the internal bus corresponds to the [[#Words|word size]]. The external buses are usually 64 or 128 bit.
+Binary code is passed to different computer components electrically via sets of lines called buses. The buses inside the CPU are called the internal data bus, and the rest are external. The number of lines in the internal bus corresponds to the [[Words|word size]]. The external buses are usually 64 or 128 bit.
