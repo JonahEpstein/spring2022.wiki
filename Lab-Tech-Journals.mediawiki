@@ -20,3 +20,14 @@
 * Virtual Machine: Emulation of a computer system within another computer.
 
 ==Data==
+
+<b>Description:</b> Learning the starting basics of a hex editor— Particularly dealing with importing files, the search feature, and data inspector. 
+
+<b>Definitions:</b>
+* Hex editor: program that displays the binary code of a file as hexadecimal, and allows you to edit that code.
+* Address Area: column to the left of the hex editor. a number is assigned to each byte of the code sequencially.
+* Hexadecimal Area: Central column of the editor, where the actual hex code is displayed.
+* Character area: rightmost column, where the hex code is translated into characters. Unless text is being encoded, this column probably look like giberish.
+
+<b>Things to remember:</b>
+* Different data types can be selected & deselected while using search.
