@@ -34,4 +34,4 @@
 
 ==The Processor==
 
-<b>Problems:</b> I can't get the simulator to open.
+<b>Problems:</b> The simulator was very slow to open.
