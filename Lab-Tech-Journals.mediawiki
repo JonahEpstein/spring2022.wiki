@@ -36,4 +36,4 @@
 
 <b>Description:</b> Used a CPU simulator to get a better understanding of processor operations. More specifically, created & executed cpu instructions/programs using the simulator.
 
-<b>Problems:</b> The simulator was very slow to open.
+<b>Problems:</b> The simulator was very slow to open. Not a big issue, but it's something that happened
