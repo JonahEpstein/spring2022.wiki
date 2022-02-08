@@ -108,7 +108,7 @@ Windows' task manager has a feature that lets users monitor memory usage. It can
 
 "Flash Memory" is a type on nonvolatile memory which, unlike DRAM, doesn't need constant refreshing. It's typically used for smartphones, tablets, network devices, and external storage (flash drives).
 
-==Questions==
+==Guiding Questions==
 
 1. Have you ever had issues with a program using excessive amounts of memory or disk space and slowing down your computer? If so, how did you identify and solve the problem?
 * I've never had an issue with any programs using excessive memory. At the very least, it hasn't happened to my knowledge.
