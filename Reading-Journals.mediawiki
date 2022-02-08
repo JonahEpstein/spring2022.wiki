@@ -90,3 +90,15 @@ There are two types of RAM: DRAM and SRAM. DRAM must be constantly be refreshed 
 
 ===Memory Module Types===
 
+There are many different types of memory chips/modules, each with its own features and mechanics that give them differing suitabilities. Different types include SDRAM, DDR, DDR2, DDR3, DDR3L, DDR4, DDR4L, & RDRAM. Several of these different types are non-compatible with each other, which is important to take note of.
+
+===Memory Features===
+
+???
+
+==Windows Disk Caching==
+
+"Virtual Memory" is a method that allows an operating system to more easily run a large application, or more easily run multiple applications at once. It works by using a section of the hard drive, referred to as the "swap file" as though it were RAM. It is possible to move the swap file from one hard drive to another one, if others are available, which can help to optimize performance.
+
+==Monitoring Memory Usage In Windows==
+
