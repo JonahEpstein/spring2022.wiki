@@ -79,3 +79,14 @@ It's important to keep a computer's CPU from overheating. There are many methods
 The chipset is a set of computer chips on the motherboard that work directly in tandem with the CPU. These chips dictate things such as CPU memory & capacity.
 
 =Memory=
+
+==Overview==
+
+The computer memory is where all the software of the computer is stored. There are two main types of computer memory: RAM (Random-Access Memory) and ROM (Read-Only Memory). The difference is that RAM is changeable while ROM is not, and that RAM is volatile (i.e. erased when power stops being supplied) while ROM memory is not.
+
+There are two types of RAM: DRAM and SRAM. DRAM must be constantly be refreshed to prevent information leakage, meaning that it's slow, but also cheap. SRAM, aka cache memory, is much faster, so holds the most frequently used data. Most motherboard memory is stored as DRAM, compared to SRAM.
+
+==Planning A Memory Installation==
+
+===Memory Module Types===
+
