@@ -33,3 +33,5 @@
 * Different data types can be selected & deselected while using search.
 
 ==The Processor==
+
+<b>Problems:</b> I can't get the simulator to open.
