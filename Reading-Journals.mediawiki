@@ -77,3 +77,5 @@ It's important to keep a computer's CPU from overheating. There are many methods
 ==Chipset==
 
 The chipset is a set of computer chips on the motherboard that work directly in tandem with the CPU. These chips dictate things such as CPU memory & capacity.
+
+=Memory=
