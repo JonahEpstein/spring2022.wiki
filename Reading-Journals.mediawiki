@@ -102,3 +102,16 @@ There are many different types of memory chips/modules, each with its own featur
 
 ==Monitoring Memory Usage In Windows==
 
+Windows' task manager has a feature that lets users monitor memory usage. It can be found under the "performance" tab in task manager. (The MacOS equivalent would be the "memory" & "cpu" tabs in the activity monitor). 
+
+==Flash Memory==
+
+"Flash Memory" is a type on nonvolatile memory which, unlike DRAM, doesn't need constant refreshing. It's typically used for smartphones, tablets, network devices, and external storage (flash drives).
+
+==Questions==
+
+1. Have you ever had issues with a program using excessive amounts of memory or disk space and slowing down your computer? If so, how did you identify and solve the problem?
+* I've never had an issue with any programs using excessive memory. At the very least, it hasn't happened to my knowledge.
+
+2. Talk about your experience with using flash memory (for example, USB flash drives) in the past. Do you think making hard drives out of flash memory rather than spinning disks would be a good decision?
+* I used to use flash drives more frequently in the past than I do now. My most recent use of a flash drive that I can recall was back during middle school. There was this small summer program a few towns over that shows kids basics of modding Minecraft. I saved the texture files I made to a flash drive. It's all downloaded to my laptop now, so I have no need of that flash drive anymore. Nowadays if I want to transfer files between computers I use google drive. The storage space on flash drives always felt limited to me, so that may bias me against the idea of using flash memory for hard drives.
