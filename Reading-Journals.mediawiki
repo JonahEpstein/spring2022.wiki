@@ -116,4 +116,4 @@ Windows' task manager has a feature that lets users monitor memory usage. It can
 2. Talk about your experience with using flash memory (for example, USB flash drives) in the past. Do you think making hard drives out of flash memory rather than spinning disks would be a good decision?
 * I used to use flash drives more frequently in the past than I do now. My most recent use of a flash drive that I can recall was back during middle school. There was this small summer program a few towns over that shows kids basics of modding Minecraft. I saved the texture files I made to a flash drive. It's all downloaded to my laptop now, so I have no need of that flash drive anymore. Nowadays if I want to transfer files between computers I use google drive. The storage space on flash drives always felt limited to me, so that may bias me against the idea of using flash memory for hard drives.
 
-=Storage=
+=Computer Design and Troubleshooting=
