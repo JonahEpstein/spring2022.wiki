@@ -117,3 +117,29 @@ Windows' task manager has a feature that lets users monitor memory usage. It can
 * I used to use flash drives more frequently in the past than I do now. My most recent use of a flash drive that I can recall was back during middle school. There was this small summer program a few towns over that shows kids basics of modding Minecraft. I saved the texture files I made to a flash drive. It's all downloaded to my laptop now, so I have no need of that flash drive anymore. Nowadays if I want to transfer files between computers I use google drive. The storage space on flash drives always felt limited to me, so that may bias me against the idea of using flash memory for hard drives.
 
 =Computer Design and Troubleshooting=
+
+==Design==
+
+It's important for computer technicians to fully understand the design of computers.
+
+===Computer Systems===
+
+Different computer systems are going to need different components & specifications depending on their intended use. CAD/CAM workstations, Gaming PCs, Editing Workstations, & Virtualization Workstations will need powerful processors, including good GPU's for some. Some may need specific peripherals, such as tablets and scanners for CAD & Editing workstations, headphones with a microphone for Gaming PCs. Some may need specific applications, like a media player & video recorder for home theater PCs, or servers applications for a Home Server, while others such as Client Workstations just need basic apps & specs.
+
+It's also important to take energy & green requirements into consideration for the design of a computer system, specifically when it comes to hardware.
+
+===Motherboard Design===
+
+The motherboard, CPU, and chipset need to be designed/selected while taking each other into account.
+
+Some things that need to be considered are: form factor, chipset composition, whether a CPU is or is not included, the CPU's size, socket size, what scale nanotechnology is used, cooling requirements, max memory amount & speed, price, etc.
+
+===Power Supply & Case Design===
+
+Factors that would go into selecting the power supply include: form factor, amount & type of power cables, noise, total wattage, number of connectors, power efficiency, and warranty.
+
+Worth note is that the form factor of the power supply should match the form factor of the case. Other things to consider with a case are:  exterior design, fans, front panel ports, number of expansion slots, panel removal/locking, etc.
+
+==Troubleshooting==
+
+tbc
