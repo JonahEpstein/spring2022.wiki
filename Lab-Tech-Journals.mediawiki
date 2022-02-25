@@ -39,3 +39,5 @@
 <b>Problems:</b> The simulator was very slow to open. Not a big issue, but it's something that happened
 
 ==Storage==
+
+==Partitions==
