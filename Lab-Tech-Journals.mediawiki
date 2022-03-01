@@ -47,3 +47,5 @@
 <b>Definitions:</b>
 * Partition: A sectioned-off space of a hard drive that's treated by the computer as its own unit.
 * Volume: A storage area in a particular file system, which the computer can access. This is distinct from partitions, in that a Volume can contain multiple partitions, or can exist across more than one drive.
+
+==Hardware Compatibility==
