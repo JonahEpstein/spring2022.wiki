@@ -49,3 +49,12 @@
 * Volume: A storage area in a particular file system, which the computer can access. This is distinct from partitions, in that a Volume can contain multiple partitions, or can exist across more than one drive.
 
 ==Hardware Compatibility==
+
+<b>Description:</b> Going through the paces of selecting components for a computer system, gaining a better understanding of the importance of their specifications.
+
+<b>Definitions:</b>
+* Form Factor: The size & shape of a hardware component. Matching up form factor between certain components is a factor in compatability.
+
+<b>Things to remember:</b> 
+* [https://www.newegg.com newegg.com] Is a website selling computers, computer parts, accessories, software, etc. Good to remember it for future.
+* There are separate "Home" and "Pro" versions of Windows, with slightly different features.
