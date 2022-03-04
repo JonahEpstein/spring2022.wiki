@@ -60,3 +60,8 @@
 * There are separate "Home" and "Pro" versions of Windows, with slightly different features.
 
 ==Picking Parts==
+
+<b>Description:</b> Similar to the previous lab, went through the process of selecting components for theoretical computer systems, but with an additional aspect of selecting components around specific specification goals.
+
+<b>Things to remember:</b> 
+* [https://pcpartpicker.com/ pcpartpicker.com] is a website for checking the compatibility of different computer hardware components.
