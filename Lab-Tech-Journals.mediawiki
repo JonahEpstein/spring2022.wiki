@@ -58,3 +58,5 @@
 <b>Things to remember:</b> 
 * [https://www.newegg.com newegg.com] Is a website selling computers, computer parts, accessories, software, etc. Good to remember it for future.
 * There are separate "Home" and "Pro" versions of Windows, with slightly different features.
+
+==Picking Parts==
