@@ -67,3 +67,8 @@
 * [https://pcpartpicker.com/ pcpartpicker.com] is a website for checking the compatibility of different computer hardware components.
 
 ==System Administration Tools==
+
+==Linux Virtual Machine==
+<b>Description:</b> This lab consists of installing and creating a Linux virtual machine on my computer.
+
+<b>Problems:</b> Ubuntu requires a flash drive in order to install. I don't own a flash drive, nor anyone else I know. I was unable to install Ubuntu.
