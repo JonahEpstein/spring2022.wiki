@@ -72,3 +72,11 @@
 <b>Description:</b> This lab consists of installing and creating a Linux virtual machine on my computer.
 
 <b>Problems:</b> Ubuntu requires a flash drive in order to install. I don't own a flash drive, nor anyone else I know. I was unable to install Ubuntu.
+
+==Event Viewer and Task Scheduler==
+
+<b>Description:</b> In viewportal, learn about using the Event Viewer & Task Scheduler activities.
+
+<b>Definitions:</b>
+* Task Scheduler: Tool which allows you to schedule actions by the computer for specific times.
+* Event Viewer: Allows you to view the instances of specific computer system events, such as errors, warnings, notices, etc., from specified parts of the system.
