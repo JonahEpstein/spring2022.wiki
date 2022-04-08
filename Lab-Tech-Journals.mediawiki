@@ -83,4 +83,5 @@
 
 ==Remote Access==
 <b>Problems:</b>
+* Ubuntu was acting too laggy for my liking, so I used Kali instead.
 * Initially when I tried running scripts in terminal I got a "Permission denied" notice. I had to use chmod to give myself permission to execute the script.
