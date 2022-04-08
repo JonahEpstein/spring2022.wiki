@@ -80,3 +80,7 @@
 <b>Definitions:</b>
 * Task Scheduler: Tool which allows you to schedule actions by the computer for specific times.
 * Event Viewer: Allows you to view the instances of specific computer system events, such as errors, warnings, notices, etc., from specified parts of the system.
+
+==Remote Access==
+<b>Problems:</b>
+* Initially when I tried running scripts in terminal I got a "Permission denied" notice. I had to use chmod to give myself permission to execute the script.
