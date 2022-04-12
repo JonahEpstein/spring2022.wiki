@@ -143,3 +143,5 @@ Worth note is that the form factor of the power supply should match the form fac
 ==Troubleshooting==
 
 tbc
+
+==Security==
