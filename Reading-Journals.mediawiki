@@ -145,3 +145,17 @@ Worth note is that the form factor of the power supply should match the form fac
 tbc
 
 ==Security==
+
+===Security Policy===
+
+A security policy is a set of rules that employees are meant to comply with in order to maintain IT security. These rules and policies usually describe things such as how company-provided computer resources can be used & by who, if & how computers can be remote accessed, who has physical access to what parts of the building, whether antivirus software is required on computers, emergency procedures, etc. many times these policies are enforced using user profiles.
+
+===Physical Security===
+
+When it comes to physical security in relation to computers/electronics, Key Cards can be used as an advantageous alternative to standard locks.
+
+===Security Threats and Vulnerabilities===
+
+Malware is one major category of security threat. If a computer is infected with a virus, then it should be quarantined, either through antivirus software, or manually through disconnecting it from the company network.
+
+Social engineering/Phishing is another major category of security threat. In this case, they work by tricking you into divulging personal/corporate information through trickery and impersonation. Countering these requires a level of personal diligence.
