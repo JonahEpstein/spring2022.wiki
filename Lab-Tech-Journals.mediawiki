@@ -86,3 +86,7 @@
 * Ubuntu was acting too laggy for my liking, so I used Kali instead.
 * Initially when I tried running scripts in terminal I got a "Permission denied" notice. I had to use chmod to give myself permission to execute the script.
 * The pig latin code didn't seem to be working quite right.
+
+==Virtual Machinery ==
+<b>Problems:</b>
+* Turns out that VMWare Fusion 11 does not work with MacOS Big Sur. needed to download version 12 instead.
