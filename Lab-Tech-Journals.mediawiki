@@ -90,3 +90,7 @@
 ==Virtual Machinery ==
 <b>Problems:</b>
 * Turns out that VMWare Fusion 11 does not work with MacOS Big Sur. needed to download version 12 instead.
+
+==Wireshark==
+<b>Problems:</b>
+* Initially tried using the Skiff desktop to do this lab, but my computer had trouble connecting to it. Downloaded Wireshark onto my MacBook instead.
